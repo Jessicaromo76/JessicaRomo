@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jessica Romo — Digital Media Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="Primary">
+      <a href="#top" class="brand">Jessica Romo</a>
+      <a href="#work" class="nav-link">Projects</a>
+    </nav>
+
+    <div class="hero">
+      <p class="eyebrow">Digital Media Portfolio</p>
+      <h1>Jessica Romo</h1>
+      <p class="intro">
+        College art student creating digital collages, identity marks, 3D scenes, and
+        generative visuals. Click any image below to inspect it up close.
+      </p>
+    </div>
+  </header>
+
+  <main id="work" class="container">
+    <h2>Coursework Gallery</h2>
+
+    <div class="gallery-grid">
+      <!-- 1. Collage -->
+      <article class="project-card">
+        <button
+          class="image-button"
+          type="button"
+          data-image="images/collage.jpg"
+          data-title="Surreal Collage Study"
+          data-description="Layered digital collage exploring contrast, scale, and visual storytelling."
+        >
+          <img src="images/collage.jpg" alt="Surreal collage assignment by Jessica Romo" />
+        </button>
+        <div class="project-info">
+          <h3>Surreal Collage Study</h3>
+          <p>Layered digital collage exploring contrast, scale, and visual storytelling.</p>
+        </div>
+      </article>
+
+      <!-- 2. Logo -->
+      <article class="project-card">
+        <button
+          class="image-button"
+          type="button"
+          data-image="images/logo.jpg"
+          data-title="Identity &amp; Logo Design"
+          data-description="Vector identity and typography study designed in Adobe Illustrator."
+        >
+          <img src="images/logo.jpg" alt="Logo and typography project by Jessica Romo" />
+        </button>
+        <div class="project-info">
+          <h3>Identity &amp; Logo Design</h3>
+          <p>Vector identity and typography study designed in Adobe Illustrator.</p>
+        </div>
+      </article>
+
+      <!-- 3. Shapes in the Matrix -->
+      <article class="project-card">
+        <button
+          class="image-button"
+          type="button"
+          data-image="images/shapes-in-the-matrix.jpg"
+          data-title="Shapes in the Matrix"
+          data-description="Generative composition exploring geometric alignment, rhythm, and grid systems."
+        >
+          <img src="images/shapes-in-the-matrix.jpg" alt="Shapes in the Matrix artwork by Jessica Romo" />
+        </button>
+        <div class="project-info">
+          <h3>Shapes in the Matrix</h3>
+          <p>Generative composition exploring geometric alignment, rhythm, and grid systems.</p>
+        </div>
+      </article>
+
+      <!-- 4. Blender Render -->
+      <article class="project-card">
+        <button
+          class="image-button"
+          type="button"
+          data-image="images/blender-render.jpg"
+          data-title="3D Scene in Blender"
+          data-description="Modeled interior composition focusing on lighting, materials, and camera framing."
+        >
+          <img src="images/blender-render.jpg" alt="3D Blender render by Jessica Romo" />
+        </button>
+        <div class="project-info">
+          <h3>3D Scene in Blender</h3>
+          <p>Modeled interior composition focusing on lighting, materials, and camera framing.</p>
+        </div>
+      </article>
+
+      <!-- 5. Video 1 (Variables) -->
+      <article class="project-card">
+        <div class="video-wrap">
+          <video controls preload="metadata" playsinline>
+            <source src="media/variables-video.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <div class="project-info">
+          <h3>Variables Motion Study</h3>
+          <p>Short description of your variables video assignment.</p>
+        </div>
+      </article>
+
+      <!-- 6. Video 2 -->
+      <article class="project-card">
+        <div class="video-wrap">
+          <video controls preload="metadata" playsinline>
+            <source src="media/video.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+        <div class="project-info">
+          <h3>Video Project</h3>
+          <p>Short description of your video or motion assignment.</p>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Jessica Romo &middot; Built with HTML, CSS &amp; JavaScript</p>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close enlarged view">
+      &times;
+    </button>
+    <figure class="lightbox-content">
+      <img id="lightboxImage" src="" alt="" />
+      <figcaption>
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxDescription"></p>
+      </figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
